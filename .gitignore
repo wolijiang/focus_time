@@ -1,0 +1,89 @@
+# ================= Maven 构建产物 =================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ================= 编译产物与打包文件 =================
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# ================= IntelliJ IDEA =================
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# ================= Eclipse / STS =================
+.settings/
+.project
+.classpath
+.factorypath
+.apt_generated/
+.springBeans
+.sts4-cache/
+
+# ================= VS Code =================
+.vscode/
+
+# ================= NetBeans =================
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ================= 日志与 JVM 诊断文件 =================
+# hprof 堆转储可能包含密码/token 明文，严禁入库
+*.log
+logs/
+hs_err_pid*
+replay_pid*
+*.hprof
+*.pid
+
+# ================= 密钥与本地配置（绝不提交） =================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+application-local.yml
+application-local.properties
+.claude/settings.local.json
+
+# ================= 操作系统杂项 =================
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ================= 临时 / 备份文件 =================
+*.tmp
+*.bak
+*.swp
+*~
+
+# ================= 可选 =================
+# 控制台截图含账号名等信息，若不想入库可取消下行注释：
+docs/截图/
